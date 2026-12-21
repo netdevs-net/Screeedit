@@ -80,7 +80,7 @@
     "react-shadow": "^20.0.0",
     "react-svg": "^16.1.18",
     "ssestream": "^1.1.0",
-    "tar": "7.5.9",
+    "tar": "8.0.2",
     "wavesurfer.js": "^7.4.2",
     "webm-duration-fix": "^1.0.4"
   },
@@ -120,7 +120,7 @@
     "webpack-dev-server": "^4.11.1"
   },
   "overrides": {
-    "tar": "7.5.9",
+    "tar": "8.0.2",
     "minimatch": "10.2.2"
   }
 }
